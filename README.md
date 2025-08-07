@@ -1,10 +1,12 @@
 # Production Quantity Calculator
 
-A web application that calculates production quantity based on the formula:
+A web application by CDC Printers Private Limited that calculates production quantity based on the formula:
 
 ```
 Production Qty = Total Qty - ((Wastage Wt / Wt of 20 Forms) * 20)
 ```
+
+© 2023 CDC Printers Private Limited. All rights reserved.
 
 ## How to Use
 

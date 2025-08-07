@@ -1,3 +1,9 @@
+/**
+ * Production Quantity Calculator
+ * © 2023 CDC Printers Private Limited
+ * All rights reserved.
+ */
+
 document.addEventListener('DOMContentLoaded', function() {
     const calculateButton = document.getElementById('calculate');
     const totalQtyInput = document.getElementById('totalQty');
